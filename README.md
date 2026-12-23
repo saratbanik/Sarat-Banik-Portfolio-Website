@@ -1,4 +1,4 @@
-# Sarat Banik – Developer Portfolio Website
+# Sarat Banik – Portfolio Website
 
 A responsive, single-page personal developer portfolio built with HTML5, Tailwind CSS, Custom CSS3, and Vanilla JavaScript. It showcases Sarat Banik's profile, hackathon experience, internships, technical skills, featured projects, education, certifications, and direct contact information.
 
@@ -133,12 +133,12 @@ sarat-banik-portfolio/
 - Convert images to optimized `.webp` format to reduce total repository size and improve load speed.
 - Add a custom domain and Open Graph meta tags for rich link previews on LinkedIn and X.
 
-## Developed By
+---
 
 <div align="center">
 
-**SARAT BANIK**
+**Developed by [SARAT BANIK](https://www.linkedin.com/in/saratbanik/)**
 
-[LinkedIn](https://www.linkedin.com/in/saratbanik/)
+</div>
 
 </div>

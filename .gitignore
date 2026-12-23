@@ -1,0 +1,39 @@
+# Environment & Secret Files
+.env
+.env.*
+*.pem
+*.key
+*.crt
+secrets.*
+credentials.*
+config.local.*
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor / IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & Temporary / Backup Files
+*.log
+*.tmp
+*.bak
+*.old
+*.zip
+*.rar
+*.7z
+
+# Node / Build Artifacts (if added later)
+node_modules/
+dist/
+build/
+.wrangler/
